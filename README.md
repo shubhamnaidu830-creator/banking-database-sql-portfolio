@@ -30,4 +30,4 @@ An end-to-end SQL portfolio project covering database setup, relational schema d
 
 ## Author
 **C Shubham Naidu**  
-GitHub: `https://github.com/<your-username>/<your-repo-name>`
+GitHub: `https://github.com/shubhamnaidu830-creator/banking-database-sql-portfolio`
